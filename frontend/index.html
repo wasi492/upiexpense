@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UPI Expense Tracker — Dashboard</title>
+  <meta name="description" content="Automatically track and visualize your UPI transactions with beautiful analytics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <div class="logo">
+        <div class="logo-icon">₹</div>
+        <div class="logo-text">
+          <span class="logo-title">UPI Tracker</span>
+          <span class="logo-sub">Auto Expense Monitor</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active" data-page="dashboard" id="nav-dashboard">
+        <span class="nav-icon">📊</span> Dashboard
+      </a>
+      <a href="#" class="nav-item" data-page="transactions" id="nav-transactions">
+        <span class="nav-icon">📋</span> Transactions
+      </a>
+      <a href="#" class="nav-item" data-page="analytics" id="nav-analytics">
+        <span class="nav-icon">📈</span> Analytics
+      </a>
+      <a href="#" class="nav-item" data-page="settings" id="nav-settings">
+        <span class="nav-icon">⚙️</span> API Settings
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="connection-status" id="connectionStatus">
+        <div class="status-dot connecting"></div>
+        <span>Connecting...</span>
+      </div>
+      <div class="last-refresh" id="lastRefresh">Never refreshed</div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main" id="main">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="menu-btn" id="menuBtn" onclick="toggleSidebar()">☰</button>
+        <h1 class="page-title" id="pageTitle">Dashboard</h1>
+      </div>
+      <div class="topbar-right">
+        <button class="refresh-btn" id="refreshBtn" onclick="refreshAll()">
+          <span class="refresh-icon">↻</span> Refresh
+        </button>
+        <div class="live-badge">
+          <span class="live-dot"></span> LIVE
+        </div>
+      </div>
+    </header>
+
+    <!-- Dashboard Page -->
+    <div class="page active" id="page-dashboard">
+      <!-- Summary Cards -->
+      <section class="cards-grid">
+        <div class="card card-spent" id="card-spent">
+          <div class="card-icon">💸</div>
+          <div class="card-info">
+            <div class="card-label">Total Spent</div>
+            <div class="card-value" id="totalSpent">—</div>
+            <div class="card-sub" id="avgTxn">Avg per txn: —</div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+        <div class="card card-received" id="card-received">
+          <div class="card-icon">💰</div>
+          <div class="card-info">
+            <div class="card-label">Total Received</div>
+            <div class="card-value" id="totalReceived">—</div>
+            <div class="card-sub">Credited to account</div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+        <div class="card card-balance" id="card-balance">
+          <div class="card-icon">📊</div>
+          <div class="card-info">
+            <div class="card-label">Net Balance</div>
+            <div class="card-value" id="netBalance">—</div>
+            <div class="card-sub" id="balanceStatus">—</div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+        <div class="card card-count" id="card-count">
+          <div class="card-icon">🔢</div>
+          <div class="card-info">
+            <div class="card-label">Transactions</div>
+            <div class="card-value" id="txnCount">—</div>
+            <div class="card-sub">Total tracked</div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+      </section>
+
+      <!-- Charts Row 1 -->
+      <section class="charts-row">
+        <div class="chart-card chart-wide">
+          <div class="chart-header">
+            <div>
+              <h2 class="chart-title">Spending Trend</h2>
+              <p class="chart-sub">Last 30 days daily spending</p>
+            </div>
+            <div class="chart-legend">
+              <span class="legend-dot spent"></span> Spent
+              <span class="legend-dot received"></span> Received
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="trendChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card chart-narrow">
+          <div class="chart-header">
+            <div>
+              <h2 class="chart-title">By Category</h2>
+              <p class="chart-sub">Spending breakdown</p>
+            </div>
+          </div>
+          <div class="chart-wrapper donut-wrapper">
+            <canvas id="categoryChart"></canvas>
+          </div>
+          <div class="legend-list" id="categoryLegend"></div>
+        </div>
+      </section>
+
+      <!-- Charts Row 2 -->
+      <section class="charts-row">
+        <div class="chart-card chart-half">
+          <div class="chart-header">
+            <div>
+              <h2 class="chart-title">Monthly Overview</h2>
+              <p class="chart-sub">Month-by-month comparison</p>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="monthChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card chart-half">
+          <div class="chart-header">
+            <div>
+              <h2 class="chart-title">Top Merchants</h2>
+              <p class="chart-sub">Where you spend most</p>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="merchantChart"></canvas>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Transactions Page -->
+    <div class="page" id="page-transactions">
+      <div class="txn-toolbar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Search merchant, bank, UPI ID..." oninput="filterTransactions()" />
+        </div>
+        <div class="filter-group">
+          <select id="typeFilter" onchange="filterTransactions()">
+            <option value="">All Types</option>
+            <option value="debit">Debit</option>
+            <option value="credit">Credit</option>
+          </select>
+          <select id="categoryFilter" onchange="filterTransactions()">
+            <option value="">All Categories</option>
+            <option value="Food">🍔 Food</option>
+            <option value="Transport">🚗 Transport</option>
+            <option value="Shopping">🛍️ Shopping</option>
+            <option value="Bills">💡 Bills</option>
+            <option value="Entertainment">🎬 Entertainment</option>
+            <option value="Healthcare">🏥 Healthcare</option>
+            <option value="Transfer">💸 Transfer</option>
+            <option value="Other">📦 Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="txn-table-wrapper">
+        <table class="txn-table" id="txnTable">
+          <thead>
+            <tr>
+              <th>Date & Time</th>
+              <th>Merchant</th>
+              <th>Bank</th>
+              <th>Category</th>
+              <th>Type</th>
+              <th>Amount</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="txnTableBody">
+            <tr><td colspan="7" class="loading-row">Loading transactions...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="txn-count-bar" id="txnCountBar">Showing — transactions</div>
+    </div>
+
+    <!-- Analytics Page -->
+    <div class="page" id="page-analytics">
+      <section class="analytics-grid">
+        <div class="chart-card full-width">
+          <div class="chart-header">
+            <div>
+              <h2 class="chart-title">Monthly Spend vs Received</h2>
+              <p class="chart-sub">Full historical overview</p>
+            </div>
+          </div>
+          <div class="chart-wrapper tall-chart">
+            <canvas id="fullMonthChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <div>
+              <h2 class="chart-title">Category Spend (Bar)</h2>
+              <p class="chart-sub">Detailed breakdown</p>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="categoryBarChart"></canvas>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <div class="chart-header">
+            <div>
+              <h2 class="chart-title">Top 10 Merchants</h2>
+              <p class="chart-sub">By total spend amount</p>
+            </div>
+          </div>
+          <div class="chart-wrapper">
+            <canvas id="merchantBarChart"></canvas>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Settings Page -->
+    <div class="page" id="page-settings">
+      <div class="settings-card">
+        <h2 class="settings-title">🔗 API Connection Settings</h2>
+        <p class="settings-desc">Configure the connection between this dashboard and your backend server.</p>
+
+        <div class="settings-form">
+          <div class="form-group">
+            <label for="apiUrlInput">Backend API URL</label>
+            <input type="text" id="apiUrlInput" value="http://localhost:3000" placeholder="http://localhost:3000" />
+          </div>
+          <div class="form-group">
+            <label for="apiKeyInput">API Key</label>
+            <input type="password" id="apiKeyInput" value="upi-tracker-secret-key-2024" placeholder="Enter API Key" />
+            <button class="show-key-btn" onclick="toggleKeyVisibility()">👁 Show</button>
+          </div>
+          <button class="save-btn" id="saveSettingsBtn" onclick="saveSettings()">💾 Save & Test Connection</button>
+          <div class="test-result" id="testResult"></div>
+        </div>
+
+        <div class="android-info">
+          <h3>📱 Android App Configuration</h3>
+          <p>In your Android app's <code>ApiService.kt</code>, set:</p>
+          <div class="code-block">
+            <div class="code-line"><span class="code-key">BASE_URL</span> = "<span class="code-val" id="codeBaseUrl">http://YOUR_PC_IP:3000</span>"</div>
+            <div class="code-line"><span class="code-key">API_KEY</span> = "<span class="code-val" id="codeApiKey">upi-tracker-secret-key-2024</span>"</div>
+          </div>
+          <p class="tip">💡 Replace <code>YOUR_PC_IP</code> with your computer's local IP (e.g. 192.168.1.5). Both phone and PC must be on same WiFi.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

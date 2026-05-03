@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.upitracker.app-mergeDebugResources-41:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\wasia\\.gradle\\caches\\9.4.1\\transforms\\51775f3b393b4563566caba877edd6b0\\transformed\\core-1.12.0\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "65",
+                        "endOffsets": "116"
+                    }
+                }
+            ]
+        }
+    ]
+}

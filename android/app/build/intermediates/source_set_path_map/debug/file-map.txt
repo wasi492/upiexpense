@@ -1,0 +1,46 @@
+com.upitracker.app-runtime-release-0 C:\Users\wasia\.gradle\caches\9.0.0\transforms\02aa4fe2caa8a4d2183c569c1bfcd5f0\transformed\runtime-release\res
+com.upitracker.app-ui-unit-release-1 C:\Users\wasia\.gradle\caches\9.0.0\transforms\06cbf9a8d44ade446296ec37342cb3d4\transformed\ui-unit-release\res
+com.upitracker.app-activity-1.8.2-2 C:\Users\wasia\.gradle\caches\9.0.0\transforms\120a39fe1f3e0a2b608e4f7cf9f77fa9\transformed\activity-1.8.2\res
+com.upitracker.app-core-runtime-2.2.0-3 C:\Users\wasia\.gradle\caches\9.0.0\transforms\186e9590302d532290957497136eb72f\transformed\core-runtime-2.2.0\res
+com.upitracker.app-ui-graphics-release-4 C:\Users\wasia\.gradle\caches\9.0.0\transforms\21941b414f0e7d8b0c8326e26ddf6ea1\transformed\ui-graphics-release\res
+com.upitracker.app-foundation-layout-release-5 C:\Users\wasia\.gradle\caches\9.0.0\transforms\2273a92d04a0939fc3a1f6bca37aa30a\transformed\foundation-layout-release\res
+com.upitracker.app-lifecycle-viewmodel-2.7.0-6 C:\Users\wasia\.gradle\caches\9.0.0\transforms\246ed10b70c5547cb4b1860f8d0337a4\transformed\lifecycle-viewmodel-2.7.0\res
+com.upitracker.app-ui-geometry-release-7 C:\Users\wasia\.gradle\caches\9.0.0\transforms\2b513a2c32c78c0721822fd79591597a\transformed\ui-geometry-release\res
+com.upitracker.app-material-release-8 C:\Users\wasia\.gradle\caches\9.0.0\transforms\301b0a970594230af2adb06f95f40080\transformed\material-release\res
+com.upitracker.app-savedstate-ktx-1.2.1-9 C:\Users\wasia\.gradle\caches\9.0.0\transforms\418cc7820ea4384b32d35972ae246a7e\transformed\savedstate-ktx-1.2.1\res
+com.upitracker.app-material3-release-10 C:\Users\wasia\.gradle\caches\9.0.0\transforms\41d64e0e118275469de03190c42ee118\transformed\material3-release\res
+com.upitracker.app-lifecycle-runtime-2.7.0-11 C:\Users\wasia\.gradle\caches\9.0.0\transforms\4824d65de225ae98f23908fff4d7b4be\transformed\lifecycle-runtime-2.7.0\res
+com.upitracker.app-ui-text-release-12 C:\Users\wasia\.gradle\caches\9.0.0\transforms\4b5727709002c5ddd02c572d13145593\transformed\ui-text-release\res
+com.upitracker.app-savedstate-1.2.1-13 C:\Users\wasia\.gradle\caches\9.0.0\transforms\4ce39bd1ff4450bc1ab97671dd99a17d\transformed\savedstate-1.2.1\res
+com.upitracker.app-ui-util-release-14 C:\Users\wasia\.gradle\caches\9.0.0\transforms\59620a9921d928b2efb41f3d6ce5110a\transformed\ui-util-release\res
+com.upitracker.app-material-ripple-release-15 C:\Users\wasia\.gradle\caches\9.0.0\transforms\5dc9d369921f0de01e8a62cb5b26505c\transformed\material-ripple-release\res
+com.upitracker.app-core-1.12.0-16 C:\Users\wasia\.gradle\caches\9.0.0\transforms\6083c38064f7f0e2055b1ee8be920f5b\transformed\core-1.12.0\res
+com.upitracker.app-profileinstaller-1.3.0-17 C:\Users\wasia\.gradle\caches\9.0.0\transforms\66a0a658739a8925530a4a6b97ab9d60\transformed\profileinstaller-1.3.0\res
+com.upitracker.app-ui-release-18 C:\Users\wasia\.gradle\caches\9.0.0\transforms\677ef907fbb7fe4f19e16bfb33e3eb5f\transformed\ui-release\res
+com.upitracker.app-core-ktx-1.12.0-19 C:\Users\wasia\.gradle\caches\9.0.0\transforms\795c84bb08bcffed449a9c9676292d35\transformed\core-ktx-1.12.0\res
+com.upitracker.app-ui-tooling-release-20 C:\Users\wasia\.gradle\caches\9.0.0\transforms\86f2b32e45047a4ffbdfda8488c6c5e9\transformed\ui-tooling-release\res
+com.upitracker.app-animation-core-release-21 C:\Users\wasia\.gradle\caches\9.0.0\transforms\8a647b451d318746bc30087c001198e6\transformed\animation-core-release\res
+com.upitracker.app-ui-tooling-preview-release-22 C:\Users\wasia\.gradle\caches\9.0.0\transforms\8cfd0726e5595b4427b1ce9635c35b4f\transformed\ui-tooling-preview-release\res
+com.upitracker.app-activity-compose-1.8.2-23 C:\Users\wasia\.gradle\caches\9.0.0\transforms\9484b69540d9fadff331f72b0b64718c\transformed\activity-compose-1.8.2\res
+com.upitracker.app-runtime-saveable-release-24 C:\Users\wasia\.gradle\caches\9.0.0\transforms\a20e717dcdf9a236775e63a5e1217f22\transformed\runtime-saveable-release\res
+com.upitracker.app-material-icons-core-release-25 C:\Users\wasia\.gradle\caches\9.0.0\transforms\b32790cab16181a01a415f4e60e5967c\transformed\material-icons-core-release\res
+com.upitracker.app-animation-release-26 C:\Users\wasia\.gradle\caches\9.0.0\transforms\b407e8ba68072c6365d95beeb075fac1\transformed\animation-release\res
+com.upitracker.app-lifecycle-viewmodel-savedstate-2.7.0-27 C:\Users\wasia\.gradle\caches\9.0.0\transforms\b47068e057253ebc7f2ba0ed262f0070\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.upitracker.app-lifecycle-livedata-core-2.7.0-28 C:\Users\wasia\.gradle\caches\9.0.0\transforms\c070b24bed03820e7d3ef8ffbc66c728\transformed\lifecycle-livedata-core-2.7.0\res
+com.upitracker.app-lifecycle-process-2.7.0-29 C:\Users\wasia\.gradle\caches\9.0.0\transforms\c49cc19d8c090201934bfe197323f2a1\transformed\lifecycle-process-2.7.0\res
+com.upitracker.app-activity-ktx-1.8.2-30 C:\Users\wasia\.gradle\caches\9.0.0\transforms\c56caed0760510278e701d45a08955ab\transformed\activity-ktx-1.8.2\res
+com.upitracker.app-emoji2-1.3.0-31 C:\Users\wasia\.gradle\caches\9.0.0\transforms\c9bf34245072d0080aec376d2da16c39\transformed\emoji2-1.3.0\res
+com.upitracker.app-startup-runtime-1.1.1-32 C:\Users\wasia\.gradle\caches\9.0.0\transforms\cffbce3e67df097e7e58d75cbaaa3a0a\transformed\startup-runtime-1.1.1\res
+com.upitracker.app-ui-tooling-data-release-33 C:\Users\wasia\.gradle\caches\9.0.0\transforms\d55f56e45afaccef645d653813cbef9d\transformed\ui-tooling-data-release\res
+com.upitracker.app-foundation-release-34 C:\Users\wasia\.gradle\caches\9.0.0\transforms\d6fa72c68a9bca3cae63e0e49e1f8771\transformed\foundation-release\res
+com.upitracker.app-lifecycle-viewmodel-ktx-2.7.0-35 C:\Users\wasia\.gradle\caches\9.0.0\transforms\d8a3183821cf92ed9f56592b62e108ff\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.upitracker.app-customview-poolingcontainer-1.0.0-36 C:\Users\wasia\.gradle\caches\9.0.0\transforms\e67b90ca1ebc4957bc58a0437f79fac7\transformed\customview-poolingcontainer-1.0.0\res
+com.upitracker.app-annotation-experimental-1.4.0-37 C:\Users\wasia\.gradle\caches\9.0.0\transforms\f0978b68cb542442d3cac63fd65316a6\transformed\annotation-experimental-1.4.0\res
+com.upitracker.app-lifecycle-runtime-ktx-2.7.0-38 C:\Users\wasia\.gradle\caches\9.0.0\transforms\f3b4c7c424bd2eca2a58a630d6117b1d\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.upitracker.app-pngs-39 D:\New folder\PROEJCT\android\app\build\generated\res\pngs\debug
+com.upitracker.app-resValues-40 D:\New folder\PROEJCT\android\app\build\generated\res\resValues\debug
+com.upitracker.app-packageDebugResources-41 D:\New folder\PROEJCT\android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.upitracker.app-packageDebugResources-42 D:\New folder\PROEJCT\android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.upitracker.app-merged_res-43 D:\New folder\PROEJCT\android\app\build\intermediates\merged_res\debug
+com.upitracker.app-debug-44 D:\New folder\PROEJCT\android\app\src\debug\res
+com.upitracker.app-main-45 D:\New folder\PROEJCT\android\app\src\main\res
